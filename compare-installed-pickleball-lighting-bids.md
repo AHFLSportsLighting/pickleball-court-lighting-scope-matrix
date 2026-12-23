@@ -15,4 +15,4 @@ For each open item, retain the bidder's written response, the party responsible 
 
 Compare the installed project totals first. Divide by the number of courts only when both bids include the same courts and scope. Keep shared trenching, controls or access costs visible in the project total so the buyer knows what a per-court figure covers.
 
-See [AHFL’s installed-cost comparison guide](https://aihuafeili.com/pickleball-court-lighting-cost-comparing-quotes/) for a reusable two-bid worksheet and public procurement examples.
+See [AHFL’s installed-cost comparison guide](https://ahflled.com/pickleball-court-lighting-cost-comparing-quotes/) for a reusable two-bid worksheet and public procurement examples.
