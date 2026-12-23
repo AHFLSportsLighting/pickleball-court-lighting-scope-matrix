@@ -6,7 +6,7 @@ This open template helps a facility team compare pickleball court-lighting propo
 
 A project quotation may cover only luminaires, or it may also assume poles, brackets, foundations, controls, cabling, calculations, aiming and commissioning. Two totals are therefore not comparable until each supplier answers the same scope questions against the same site information.
 
-Start with a dimensioned court plan and one written brief. The brief should identify whether the venue is indoor or outdoor, the number of courts, expected operating modes, any existing mounting points, nearby sensitive boundaries and the party responsible for electrical and structural work. For a buyer-side input list, see AHFL's [pickleball court lighting RFQ checklist](https://aihuafeili.com/pickleball-court-lighting-rfq-checklist/).
+Start with a dimensioned court plan and one written brief. The brief should identify whether the venue is indoor or outdoor, the number of courts, expected operating modes, any existing mounting points, nearby sensitive boundaries and the party responsible for electrical and structural work. For a buyer-side input list, see AHFL's [pickleball court lighting RFQ checklist](https://ahflled.com/pickleball-court-lighting-rfq-checklist/).
 
 ## Use one row for every proposal
 
@@ -35,7 +35,7 @@ This is especially important when the project has glare, spill-light, mounting-h
 
 First align the technical basis: court geometry, performance criteria, mounting constraints, operating scenes and acceptance method. Then compare commercial scope. A lower total may reflect a legitimate exclusion, but it should be visible before an order is issued.
 
-For a broader pre-quote sequence covering layout, glare, electrical responsibilities and handover, use AHFL's [Pickleball Court Lighting Planning & RFQ Guide](https://aihuafeili.com/pickleball-court-lighting-layout-lux-glare-control-and-rfq-planning/).
+For a broader pre-quote sequence covering layout, glare, electrical responsibilities and handover, use AHFL's [Pickleball Court Lighting Planning & RFQ Guide](https://ahflled.com/pickleball-court-lighting-layout-lux-glare-control-and-rfq-planning/).
 
 ## Decision record before award
 
