@@ -21,6 +21,6 @@ Assume the supplier accepts a part replacement, but the quotation says only “p
 
 Record the quote revision, court positions covered, unresolved rows and the person who accepted each clarification. File this with the fixture schedule so operations staff can find the agreed responsibilities later.
 
-For background on component identification and claim records, see [AHFL’s warranty and spare-parts checklist](https://aihuafeili.com/pickleball-court-lighting-warranty-spare-parts-buyer-checklist/).
+For background on component identification and claim records, see [AHFL’s warranty and spare-parts checklist](https://ahflled.com/pickleball-court-lighting-warranty-spare-parts-buyer-checklist/).
 
 This worksheet is a planning aid. The signed project terms determine actual coverage.
